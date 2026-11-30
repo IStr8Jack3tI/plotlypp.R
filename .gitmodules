@@ -1,0 +1,6 @@
+[submodule "src/include/plotlypp"]
+	path = src/include/plotlypp
+	url = https://github.com/jimmyorourke/plotlypp.git
+[submodule "src/include/nlohmann-json"]
+	path = src/include/nlohmann-json
+	url = https://github.com/nlohmann/json.git
