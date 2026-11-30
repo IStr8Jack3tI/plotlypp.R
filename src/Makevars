@@ -1,0 +1,2 @@
+CXX_STD = 17
+PKG_CPPFLAGS = -Iinclude/plotlypp/include -Iinclude/nlohmann-json/single_include 

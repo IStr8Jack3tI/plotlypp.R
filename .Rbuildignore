@@ -1,0 +1,6 @@
+^LICENSE\.md$
+^[.]?air[.]toml$
+^\.vscode$
+^\.gitmodules$
+^src/include/plotlypp/(?!include(/|$)|LICENSE$)
+^src/include/nlohmann-json/(?!single_include(/|$)|LICENSE\.MIT$)
